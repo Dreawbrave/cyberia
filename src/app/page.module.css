@@ -1,0 +1,15 @@
+.wrapper {
+	padding: 0 17%;
+}
+
+@media (max-width: 1536px) {
+	.wrapper {
+		padding: 0 148px;
+	}
+}
+
+@media (max-width: 376px) {
+	.wrapper {
+		padding: 0 24px;
+	}
+}
